@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favourite - Fashion</title>
+  <meta name="description" content="Discover the latest fashion trends, collections, and lifestyle tips at Favourite - Fashion. Shop our exclusive catalogues today." />
+  <!-- Auto-import Poppins Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/global.css" />
+  <link rel="icon" type="image/png" href="./assets/logo.svg" />
+</head>
+<body class="body-page">
+  <a href="#main-content" class="skip-to-content">Skip to content</a>
+
+  <!-- Header Component -->
+  <app-header></app-header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-grow section-padded container">
+    <div class="fav-header">
+      <h1 class="fav-title">
+        <span data-i18n="favourite">Your</span> <span class="fav-title-highlight" data-i18n="favourite">Favourites</span>
+      </h1>
+      <p class="fav-subtitle">Items you've added to your wishlist.</p>
+    </div>
+
+    <!-- Populated State -->
+    <div class="fav-grid">
+      <!-- Item 1 -->
+      <div class="fav-item">
+        <img src="./assets/Rectangle 20.png" alt="Hoodie" class="fav-item-image" loading="lazy" />
+        <div class="fav-item-body">
+          <div class="fav-item-top">
+            <div>
+               <h3 class="fav-item-name">Hoodie with Tape</h3>
+               <p class="fav-item-variant">Yellow / Medium</p>
+            </div>
+            <button class="fav-heart-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0z"/></svg>
+            </button>
+          </div>
+          <div class="fav-item-bottom">
+            <span class="fav-item-price">$50.00</span>
+            <button class="btn-add-cart-sm" data-i18n="add_to_cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="fav-item">
+        <img src="./assets/Rectangle 21.png" alt="Coat" class="fav-item-image object-top" />
+        <div class="fav-item-body">
+          <div class="fav-item-top">
+            <div>
+               <h3 class="fav-item-name">Classic Parka</h3>
+               <p class="fav-item-variant">Beige / Large</p>
+            </div>
+            <button class="fav-heart-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0z"/></svg>
+            </button>
+          </div>
+          <div class="fav-item-bottom">
+            <span class="fav-item-price">$120.00</span>
+            <button class="btn-add-cart-sm" data-i18n="add_to_cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="fav-item">
+        <img src="./assets/Rectangle 22.png" alt="T-Shirt" class="fav-item-image object-top" />
+        <div class="fav-item-body">
+          <div class="fav-item-top">
+            <div>
+               <h3 class="fav-item-name">Graphic T-Shirt</h3>
+               <p class="fav-item-variant">White / Medium</p>
+            </div>
+            <button class="fav-heart-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0z"/></svg>
+            </button>
+          </div>
+          <div class="fav-item-bottom">
+            <span class="fav-item-price">$30.00</span>
+            <button class="btn-add-cart-sm" data-i18n="add_to_cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="fav-item">
+        <img src="./assets/Rectangle 49.png" alt="Jacket" class="fav-item-image object-top" />
+        <div class="fav-item-body">
+          <div class="fav-item-top">
+            <div>
+               <h3 class="fav-item-name">Denim Jacket</h3>
+               <p class="fav-item-variant">Blue / Small</p>
+            </div>
+            <button class="fav-heart-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0z"/></svg>
+            </button>
+          </div>
+          <div class="fav-item-bottom">
+            <span class="fav-item-price">$85.00</span>
+            <button class="btn-add-cart-sm" data-i18n="add_to_cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="fav-item">
+        <img src="./assets/Rectangle 50.png" alt="Tee" class="fav-item-image object-top" />
+        <div class="fav-item-body">
+          <div class="fav-item-top">
+            <div>
+               <h3 class="fav-item-name">Casual White Tee</h3>
+               <p class="fav-item-variant">White / Large</p>
+            </div>
+            <button class="fav-heart-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0z"/></svg>
+            </button>
+          </div>
+          <div class="fav-item-bottom">
+            <span class="fav-item-price">$25.00</span>
+            <button class="btn-add-cart-sm" data-i18n="add_to_cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="fav-item">
+        <img src="./assets/charming-slim-brunette-woman-pin-up-dress-coquettishly-raised-her-leg-isolated-wall.png" alt="Dress" class="fav-item-image fav-item-image-purple object-top" />
+        <div class="fav-item-body">
+          <div class="fav-item-top">
+            <div>
+               <h3 class="fav-item-name">Striped Pink Dress</h3>
+               <p class="fav-item-variant">Pink / Medium</p>
+            </div>
+            <button class="fav-heart-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0z"/></svg>
+            </button>
+          </div>
+          <div class="fav-item-bottom">
+            <span class="fav-item-price">$45.00</span>
+            <button class="btn-add-cart-sm" data-i18n="add_to_cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 7 -->
+      <div class="fav-item">
+        <img src="./assets/curly-woman-jumping-purple-background-young-cheerful-girl-green-skirt-pink-sweater-looks-away-isolated 1.png" alt="Skirt" class="fav-item-image fav-item-image-purple object-top" />
+        <div class="fav-item-body">
+          <div class="fav-item-top">
+            <div>
+               <h3 class="fav-item-name">Green Skirt</h3>
+               <p class="fav-item-variant">Green / Small</p>
+            </div>
+            <button class="fav-heart-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0z"/></svg>
+            </button>
+          </div>
+          <div class="fav-item-bottom">
+            <span class="fav-item-price">$55.00</span>
+            <button class="btn-add-cart-sm" data-i18n="add_to_cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 8 -->
+      <div class="fav-item">
+        <img src="./assets/slender-girl-great-mood-is-having-fun-dancing-with-bag-her-hands-shot-italian-model-wrap-dress 1.png" alt="Wrap Dress" class="fav-item-image object-top" />
+        <div class="fav-item-body">
+          <div class="fav-item-top">
+            <div>
+               <h3 class="fav-item-name">Polkadot Red Dress</h3>
+               <p class="fav-item-variant">Red / Medium</p>
+            </div>
+            <button class="fav-heart-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78v0z"/></svg>
+            </button>
+          </div>
+          <div class="fav-item-bottom">
+            <span class="fav-item-price">$95.00</span>
+            <button class="btn-add-cart-sm" data-i18n="add_to_cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Component -->
+  <app-footer></app-footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Fashion Hub | LET'S EXPLORE UNIQUE CLOTHES</title>
+  <meta name="description" content="Discover curated fashion collections, trending streetwear, and exclusive deals. Explore our unique catalogues and join the fashion community today." />
+  
+  <!-- SEO & Social Media (Open Graph) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Premium Fashion Hub | Shop Unique Trends" />
+  <meta property="og:description" content="Elevate your style with our latest fashion trends and exclusive collections. Live for influential and innovative fashion!" />
+  <meta property="og:image" content="./assets/logo.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  
+  <link rel="icon" type="image/png" href="./assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/global.css" />
+</head>
+<body class="font-sans antialiased overflow-x-hidden">
+  <a href="#main-content" class="skip-to-content">Skip to content</a>
+
+  <!-- Header Component -->
+  <app-header></app-header>
+
+  <!-- Hero Section -->
+  <main id="main-content" class="container mx-auto px-6 mt-4 reveal">
+    <div class="bg-brand-gray dark:bg-slate-900 rounded-[40px] relative overflow-hidden flex flex-col items-center p-10 md:p-16 md:pb-0 md:flex-row md:items-center">
+      
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img src="./assets/star.svg" class="absolute top-[10%] left-[45%] w-8 h-8 opacity-20" alt="" />
+        <img src="./assets/star.svg" class="absolute top-[20%] right-[10%] w-10 h-10 opacity-20" alt="" />
+        <img src="./assets/star.svg" class="absolute bottom-[25%] left-[5%] w-14 h-14 opacity-20" alt="" />
+        <img src="./assets/star.svg" class="absolute bottom-[20%] right-[8%] w-12 h-12 opacity-20" alt="" />
+      </div>
+
+      <!-- Text Content -->
+      <div class="flex-1 w-full z-10 pb-10 md:pb-24 md:pr-10">
+        <h1 class="text-[2.8rem] md:text-[5rem] lg:text-[115px] font-black leading-[1.05] uppercase flex flex-col items-start gap-1 md:gap-2 mb-8 tracking-[-0.02em]">
+          <span class="bg-white dark:bg-slate-800 px-6 py-1 -rotate-2 relative inline-block text-brand-dark dark:text-white" data-i18n="hero_1">LET'S</span>
+          <span class="z-10 text-brand-dark dark:text-white" data-i18n="hero_2">EXPLORE</span>
+          <span class="highlight-box px-6 py-1 rotate-1 relative inline-block text-on-yellow" data-i18n="hero_3">UNIQUE</span>
+          <span class="z-10 text-brand-dark dark:text-white" data-i18n="hero_4">CLOTHES.</span>
+        </h1>
+        
+        <p class="text-lg md:text-xl font-medium tracking-wider mb-8" data-i18n="hero_sub">
+          Live for Influential and Innovative fashion!
+        </p>
+
+        <a href="#" class="inline-block bg-black dark:bg-white text-white dark:text-black px-8 py-4 font-semibold text-lg md:text-xl rounded-lg transition-all duration-300 shadow-xl hover:bg-gray-800 dark:hover:bg-gray-100" data-i18n="shop_now">
+          SHOP NOW
+        </a>
+      </div>
+
+      <!-- Image Content -->
+      <div class="flex-1 w-full relative z-10 flex justify-center items-end mt-8 md:mt-0 xl:pl-8">
+        <img src="./assets/incendiary-fantastically-beautiful-girl-coat-eco-fur-moves-fun-picture-lovely-lady-pink-clothes-removebg-preview 1.png" alt="Fashion Girl" class="w-full max-w-[500px] lg:max-w-[750px] h-auto object-contain md:scale-105 origin-bottom translate-y-4" />
+      </div>
+    </div>
+  </main>
+
+  <!-- Brands Banner -->
+  <section class="w-full bg-brand-yellow mt-12 md:mt-16 py-10 px-6 reveal">
+    <div class="container mx-auto flex flex-wrap justify-between items-center gap-10 md:gap-14 lg:gap-16 px-4">
+      <img src="./assets/brands/hm.svg" alt="H&M" class="h-6 md:h-7 object-contain w-auto mix-blend-multiply opacity-80 hover:opacity-100 transition-opacity duration-300" />
+      <img src="./assets/brands/obey.svg" alt="Obey" class="h-5 md:h-6 object-contain w-auto mix-blend-multiply opacity-80 hover:opacity-100 transition-opacity duration-300" />
+      <img src="./assets/brands/shopify.svg" alt="Shopify" class="h-6 md:h-7 object-contain w-auto mix-blend-multiply opacity-80 hover:opacity-100 transition-opacity duration-300" />
+      <img src="./assets/brands/lacoste.svg" alt="Lacoste" class="h-5 md:h-6 object-contain w-auto mix-blend-multiply opacity-80 hover:opacity-100 transition-opacity duration-300" />
+      <img src="./assets/brands/levis.svg" alt="Levi's" class="h-6 md:h-7 object-contain w-auto mix-blend-multiply opacity-80 hover:opacity-100 transition-opacity duration-300" />
+      <img src="./assets/brands/amazon.svg" alt="Amazon" class="h-6 md:h-7 object-contain w-auto mix-blend-multiply opacity-80 hover:opacity-100 transition-opacity duration-300" />
+    </div>
+  </section>
+
+  <!-- New Arrivals Section -->
+  <section class="py-16 md:py-24 px-6 container mx-auto">
+    <div class="relative inline-block mb-16 lg:mb-20 reveal">
+      <h2 class="section-title" data-i18n="new_arrivals">
+        NEW ARRIVALS
+        <div class="absolute -bottom-1 right-0 w-[60%] h-[30%] bg-brand-yellow z-[-1] rounded-full opacity-60"></div>
+      </h2>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8">
+      <div class="group cursor-pointer reveal card-premium">
+        <div class="card-img-container">
+           <img src="./assets/Rectangle 20.png" alt="Hoodies & Sweatshirt" class="card-img" loading="lazy" />
+        </div>
+        <div class="flex justify-between items-center px-1">
+           <div class="flex-grow">
+             <h3 class="text-2xl font-black text-brand-dark dark:text-white tracking-tight mb-1" data-i18n="hoodie_title">Hoodies & Sweetshirt</h3>
+             <p class="text-gray-400 font-medium text-lg" data-i18n="explore_now">Explore Now!</p>
+           </div>
+           <img src="./assets/arrow-right.svg" class="w-8 h-8 opacity-40 dark:opacity-70 transition-all group-hover:opacity-100 group-hover:translate-x-1 dark:invert" alt="Arrow" />
+        </div>
+      </div>
+      
+      <div class="group cursor-pointer reveal card-premium" style="transition-delay: 200ms;">
+        <div class="card-img-container">
+           <img src="./assets/Rectangle 21.png" alt="Coats & Parkas" class="card-img" loading="lazy" />
+        </div>
+        <div class="flex justify-between items-center px-1">
+           <div class="flex-grow">
+             <h3 class="text-2xl font-black text-brand-dark dark:text-white tracking-tight mb-1" data-i18n="coats_title">Coats & Parkas</h3>
+             <p class="text-gray-400 font-medium text-lg" data-i18n="explore_now">Explore Now!</p>
+           </div>
+           <img src="./assets/arrow-right.svg" class="w-8 h-8 opacity-40 dark:opacity-70 transition-all group-hover:opacity-100 group-hover:translate-x-1 dark:invert" alt="Arrow" />
+        </div>
+      </div>
+      
+      <div class="group cursor-pointer reveal card-premium" style="transition-delay: 400ms;">
+        <div class="card-img-container">
+           <img src="./assets/Rectangle 22.png" alt="Tees & T-Shirt" class="card-img" loading="lazy" />
+        </div>
+        <div class="flex justify-between items-center px-1">
+           <div class="flex-grow">
+             <h3 class="text-2xl font-black text-brand-dark dark:text-white tracking-tight mb-1" data-i18n="tees_title">Tees & T-Shirt</h3>
+             <p class="text-gray-400 font-medium text-lg" data-i18n="explore_now">Explore Now!</p>
+           </div>
+           <img src="./assets/arrow-right.svg" class="w-8 h-8 opacity-40 dark:opacity-70 transition-all group-hover:opacity-100 group-hover:translate-x-1 dark:invert" alt="Arrow" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="w-full bg-payday-gradient pt-10 md:pt-0 overflow-hidden relative reveal">
+    <div class="absolute inset-0 z-0 pointer-events-none opacity-20">
+      <img src="./assets/star.svg" class="absolute top-[15%] left-[10%] w-10 h-10" alt="" />
+      <img src="./assets/star.svg" class="absolute bottom-[20%] left-[15%] w-14 h-14" alt="" />
+      <img src="./assets/star.svg" class="absolute top-[35%] left-[35%] w-8 h-8" alt="" />
+      <img src="./assets/star.svg" class="absolute top-[10%] left-[80%] w-12 h-12" alt="" />
+    </div>
+
+    <div class="container mx-auto flex flex-col md:flex-row items-center relative z-10 px-6">
+      <div class="w-full md:w-[45%] flex justify-center md:justify-start items-end mt-8 md:mt-0">
+         <img src="./assets/image 12.png" alt="Payday Girl" class="max-w-[120%] h-auto md:max-h-[650px] md:-ml-20 object-contain origin-bottom" />
+      </div>
+      
+      <div class="w-full md:w-[55%] flex flex-col justify-center items-start py-12 md:py-24 md:pl-16">
+        <h2 class="text-[2.8rem] md:text-[5rem] lg:text-[110px] font-black leading-[1.1] uppercase flex flex-col items-start mb-8 tracking-[-0.01em]">
+          <span class="bg-white dark:bg-slate-800 px-8 py-2 -rotate-2 relative mb-4 inline-block text-brand-dark dark:text-white shadow-sm" data-i18n="payday">PAYDAY</span>
+          <span class="z-10 text-on-yellow px-2" data-i18n="sale_now">SALE NOW</span>
+        </h2>
+
+        <p class="text-lg md:text-2xl font-medium leading-relaxed mb-8 max-w-lg text-on-yellow" data-i18n="payday_desc">
+          Spend minimal $100 get 30% off voucher code for your next purchase
+        </p>
+
+        <div class="mb-10">
+          <p class="font-black text-xl md:text-2xl tracking-tight text-on-yellow">1 June - 10 June 2021</p>
+          <p class="text-[17px] font-semibold mt-2 text-on-yellow opacity-80">*Terms & Conditions apply</p>
+        </div>
+
+        <a href="#" class="btn-shop dark:bg-white dark:text-black dark:hover:bg-gray-100" data-i18n="shop_now">SHOP NOW</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Young's Favourite Section -->
+  <section class="py-16 md:py-24 px-6 container mx-auto">
+    <div class="relative inline-block mb-16 lg:mb-20 reveal">
+      <h2 class="section-title" data-i18n="youngs_fav">
+        Young's Favourite
+        <div class="absolute -bottom-1 right-0 w-[45%] h-[30%] bg-brand-yellow z-[-1] rounded-full opacity-60"></div>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12">
+      <div class="group cursor-pointer reveal">
+        <div class="rounded-[32px] overflow-hidden mb-6 h-[300px] md:h-[400px]">
+           <img src="./assets/Rectangle 49.png" alt="Trending on instagram" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-105" />
+        </div>
+        <div class="flex justify-between items-center px-1">
+           <div class="flex-grow">
+             <h3 class="text-2xl font-black text-brand-dark dark:text-white tracking-tight mb-1" data-i18n="trending_ig">Trending on instagram</h3>
+             <p class="text-gray-400 font-medium text-lg" data-i18n="explore_now">Explore Now!</p>
+           </div>
+           <img src="./assets/arrow-right.svg" class="w-8 h-8 opacity-40 dark:opacity-70 transition-all group-hover:opacity-100 group-hover:translate-x-1 dark:invert" alt="Arrow" />
+        </div>
+      </div>
+      
+      <div class="group cursor-pointer reveal" style="transition-delay: 200ms;">
+        <div class="rounded-[32px] overflow-hidden mb-6 h-[300px] md:h-[400px]">
+           <img src="./assets/Rectangle 50.png" alt="All Under $40" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-105" />
+        </div>
+        <div class="flex justify-between items-center px-1">
+           <div class="flex-grow">
+             <h3 class="text-2xl font-black text-brand-dark dark:text-white tracking-tight mb-1" data-i18n="under_40">All Under $40</h3>
+             <p class="text-gray-400 font-medium text-lg" data-i18n="explore_now">Explore Now!</p>
+           </div>
+           <img src="./assets/arrow-right.svg" class="w-8 h-8 opacity-40 dark:opacity-70 transition-all group-hover:opacity-100 group-hover:translate-x-1 dark:invert" alt="Arrow" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile App Section -->
+  <section class="py-16 px-6 md:py-24 flex flex-col md:flex-row items-center gap-16 md:gap-0 overflow-hidden container mx-auto">
+    <div class="w-full md:w-1/2 flex flex-col text-center md:text-left md:pr-10 lg:pl-10 reveal-left">
+       <h2 class="text-[3.5rem] md:text-[5rem] font-black uppercase leading-[1.1] tracking-[-0.01em] mb-10 max-w-[28rem] md:max-w-none mx-auto md:mx-0" data-i18n="download_app">
+         DOWNLOAD APP & GET THE VOUCHER!
+       </h2>
+       <p class="text-gray-400 font-medium text-lg md:text-xl leading-relaxed mb-12 max-w-[28rem] mx-auto md:mx-0" data-i18n="download_desc">
+         Get 30% off for first transaction using Rondovision mobile app for now.
+       </p>
+       <div class="flex items-center justify-center md:justify-start gap-4">
+         <a href="#" class="inline-block transition-transform duration-300 hover:-translate-y-1">
+           <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" class="h-14 w-auto" alt="App Store" />
+         </a>
+         <a href="#" class="inline-block transition-transform duration-300 hover:-translate-y-1">
+           <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" class="h-14 w-auto" alt="Google Play" />
+         </a>
+       </div>
+    </div>
+
+    <div class="w-full md:w-1/2 relative flex justify-center py-10 md:py-0 reveal-right">
+      <div class="absolute inset-0 flex justify-center items-center pointer-events-none z-[-1]">
+         <div class="border border-solid border-gray-100 rounded-full absolute w-[350px] h-[350px] opacity-40"></div>
+         <div class="border border-solid border-gray-100 rounded-full absolute w-[500px] h-[500px] opacity-30"></div>
+         <div class="border border-solid border-gray-50 rounded-full absolute w-[700px] h-[700px] opacity-20"></div>
+         <div class="rounded-full absolute w-5 h-5 bg-brand-yellow top-[10%] right-[20%]"></div>
+         <div class="rounded-full absolute w-3 h-3 bg-gray-300 bottom-[20%] right-[15%]"></div>
+         <div class="rounded-full absolute w-4 h-4 bg-brand-yellow bottom-[5%] left-[10%] opacity-80"></div>
+      </div>
+      
+      <div class="relative w-[300px] h-[610px] bg-white rounded-[50px] shadow-[0_50px_100px_rgba(0,0,0,0.15)] border-[12px] border-[#eff0f1] overflow-hidden ml-5">
+        <div class="w-full h-full bg-[#f8f9fa] flex flex-col p-6">
+           <div class="flex justify-between items-center mb-8 mt-4">
+             <div class="w-6 h-6 flex flex-col justify-between cursor-pointer">
+               <span class="w-full h-0.5 bg-black rounded-full"></span>
+               <span class="w-3/4 h-0.5 bg-black rounded-full"></span>
+               <span class="w-full h-0.5 bg-black rounded-full"></span>
+             </div>
+             <div class="w-10 h-10 rounded-full border-2 border-brand-yellow p-0.5">
+               <div class="w-full h-full rounded-full bg-gray-200 overflow-hidden"><img src="https://i.pravatar.cc/100?img=5" alt="User" /></div>
+             </div>
+           </div>
+           <h3 class="font-black text-2xl mb-6">Match your <span class="bg-brand-yellow px-1 rounded">style</span></h3>
+           <div class="w-full bg-white rounded-2xl p-4 flex items-center gap-3 mb-6 text-sm shadow-sm border border-gray-50 text-gray-400">
+             <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2.5"/><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+             Search...
+           </div>
+           <div class="flex gap-2 mb-8">
+             <span class="text-xs font-black px-4 py-2 rounded-full bg-brand-yellow text-black whitespace-nowrap">Trending Now</span>
+             <span class="text-xs font-black px-4 py-2 rounded-full bg-gray-200 text-gray-500 whitespace-nowrap">All</span>
+           </div>
+           <div class="grid grid-cols-2 gap-4 flex-1">
+              <div class="flex flex-col">
+                <div class="bg-white p-1 rounded-2xl shadow-sm mb-3"><img src="./assets/slender-girl-great-mood-is-having-fun-dancing-with-bag-her-hands-shot-italian-model-wrap-dress 1.png" class="w-full h-36 object-cover rounded-xl" /></div>
+                <p class="font-black text-[11px] mb-1">Polkadot Red Dress</p>
+                <p class="text-gray-400 font-bold text-[10px]">Rs. 1,499.00</p>
+              </div>
+              <div class="flex flex-col">
+                <div class="bg-white p-1 rounded-2xl shadow-sm mb-3"><img src="./assets/charming-slim-brunette-woman-pin-up-dress-coquettishly-raised-her-leg-isolated-wall.png" class="w-full h-36 object-cover rounded-xl" /></div>
+                <p class="font-black text-[11px] mb-1">Striped Pink Dress</p>
+                <p class="text-gray-400 font-bold text-[10px]">Rs. 1,299.00</p>
+              </div>
+           </div>
+           <div class="absolute bottom-0 w-full left-0 bg-white shadow-[0_-10px_30px_rgba(0,0,0,0.05)] py-6 px-10 flex justify-between items-center z-10 border-t border-gray-50">
+             <div class="w-6 h-6 text-brand-yellow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></div>
+             <div class="w-6 h-6 text-gray-300"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/></svg></div>
+             <div class="relative w-6 h-6 text-gray-300">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 20a1 1 0 100 2 1 1 0 000-2zm10 0a1 1 0 100 2 1 1 0 000-2zM4 2h2l1 2h14l-2 9H7l-1-7H4V2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="absolute -top-1.5 -right-2 bg-red-500 w-4 h-4 rounded-full text-[9px] text-white flex justify-center items-center font-black border-2 border-white">2</span>
+             </div>
+             <div class="w-6 h-6 text-gray-300"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-7 8-7s8 3 8 7" stroke-linecap="round"/></svg></div>
+           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Component -->
+  <app-newsletter></app-newsletter>
+
+  <!-- Footer Component -->
+  <app-footer></app-footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
